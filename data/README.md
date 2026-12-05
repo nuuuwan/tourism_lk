@@ -1,5 +1,5 @@
 # Data (TourismLK)
-*Updated 2026-12-04 06:04:08*
+*Updated 2026-12-05 06:04:57*
 
 ## PDFs from [SLTDA](https://www.sltda.gov.lk/statistics)
 *100 [PDFs](sltda/pdf) scraped*
